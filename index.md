@@ -10,5 +10,5 @@
 **Website**:
 
 * [Fridge Fresh Website](https://richardvinguyen.github.io/FridgeFresh/)
-* [Fridge Fresh Website Source Code](https://github.com/richardvinguyen/GemionFunction)
+* [Fridge Fresh Website Source Code](https://github.com/richardvinguyen/FridgeFresh)
 
