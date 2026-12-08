@@ -5,7 +5,7 @@
 **Legal Documentation**:
 
 * [Privacy Policy](./legal/privacy_policy.md)
-* [Terms of Use \& Disclaimer](./legal/terms.md)
+* [Terms of Use & Disclaimer](./legal/terms.md)
 
 **Website**:
 
