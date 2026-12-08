@@ -4,8 +4,8 @@
 
 **Legal Documentation**:
 
-* [Privacy Policy](./legal/privacy_policy.md)
 * [Terms of Use & Disclaimer](./legal/terms.md)
+* [Privacy Policy](./legal/privacy_policy.md)
 
 **Website**:
 
